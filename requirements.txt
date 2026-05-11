@@ -1,0 +1,6 @@
+Django==3.2.8
+pandas
+pyecharts
+scikit-learn
+pymysql
+joblib

@@ -1,0 +1,152 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>岗位求职智能分析系统</title>
+
+    <link rel="stylesheet" href="../static/bootstrap-3.4.1/css/bootstrap.css">
+</head>
+<style>
+    body {
+        background-image: url("../static/images/bg.jpg");
+        background-size: 100%;
+    }
+
+    #title_ {
+        position: absolute;
+        color: white;
+        margin-left: 750px;
+        margin-top: -100px;
+        font-size: 50px;
+    }
+
+    form {
+        margin-top: 240px;
+        margin-left: 600px;
+    }
+
+    label {
+        color: white;
+    }
+
+    .form-control {
+        width: 500px;
+        height: 30px;
+    }
+
+    .btn {
+        margin-top: 20px;
+        margin-left: 200px;
+        width: 100px;
+        height: 40px;
+    }
+
+    #winds {
+        position: absolute;
+        width: 450px;
+        height: 500px;
+        background-color: #0b6fa2;
+        margin-top: -500px;
+        margin-left: 620px;
+        display: none;
+        border-radius: 10px; /* 添加圆角 */
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* 添加阴影效果 */
+    }
+
+    #winds_text1 {
+        font-size: 45px;
+        color: white;
+        padding-top: 20px; /* 添加顶部内边距 */
+    }
+
+    #winds_text2 {
+        width: 100%;
+        height: 250px;
+        font-size: 50px;
+        padding-top: 80px;
+        display: flex; /* 使用Flexbox布局 */
+        justify-content: center; /* 水平居中 */
+        align-items: center; /* 垂直居中 */
+    }
+
+    #winds_text2 span {
+        color: white;
+        align-items: center;
+        text-align: center;
+    }
+
+    #btn_2 {
+        width: 150px;
+        margin-left: 150px;
+        margin-top: 50px;
+        padding: 10px 20px; /* 添加内边距 */
+        border-radius: 5px; /* 按钮添加圆角 */
+        background-color: #0b6fa2; /* 与#winds背景色相同 */
+        color: white; /* 文字颜色为白色 */
+        border: none; /* 无边框 */
+        cursor: pointer; /* 鼠标悬停时变为小手 */
+        transition: background-color 0.3s ease; /* 背景色过渡效果 */
+    }
+
+    #btn_2:hover {
+        background-color: #2998c6; /* 鼠标悬停时改变背景色 */
+    }
+
+</style>
+<body>
+<div id="title_">岗位推荐</div>
+<form action="/skl/" method="post">
+    {% csrf_token %}
+    <div class="form-group">
+        <label for="exampleInputEmail1">期望薪资/年</label>
+        <input type="text" class="form-control" name="salary">
+    </div>
+
+    <div class="form-group">
+        <label for="exampleInputPassword1">期望岗位地址</label>
+        <input type="text" class="form-control" name="location">
+    </div>
+
+    <div class="form-group">
+        <label for="exampleInputPassword1">工作经验/年</label>
+        <input type="text" class="form-control" name="experience">
+    </div>
+
+    <div class="form-group">
+        <label for="exampleInputPassword1">自身学历</label>
+        <input type="text" class="form-control" name="education">
+    </div>
+
+    <div class="form-group">
+        <label for="exampleInputPassword1">掌握技能</label>
+        <input type="text" class="form-control" name="solfware">
+    </div>
+
+    <button type="submit" class="btn btn-default" id="btn" onclick="ll()">提交</button>
+</form>
+
+<div id="winds">
+    <div id="winds_text1"><span>推荐岗位：</span></div>
+    <div id="winds_text2"><span>{{ ch }}</span></div>
+    <button type="button" class="btn btn-default" id="btn_2" onclick="no_show_div()">关闭</button>
+</div>
+</body>
+<script>
+    window.onload = function () {
+        var key = "{{ ch }}";
+        if (key) {
+            show_div()
+        }
+        key = ""
+    }
+
+    function show_div() {
+        document.getElementById('winds').style.display = 'block';
+    }
+
+    function no_show_div() {
+        document.getElementById('winds').style.display = 'none';
+    }
+</script>
+</html>

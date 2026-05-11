@@ -1,0 +1,369 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-image: url("../images/bg.jpg");
+    background-size: 100%;
+}
+
+
+#itemTop {
+    position: absolute;
+    height: 100px;
+    width: 1526px;
+    background-image: url("../images/head_bg.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: auto 100%;
+}
+
+#title_ {
+    position: absolute;
+    color: white;
+    margin-left: 40%;
+    margin-top: 1%;
+}
+
+#itemBottom {
+    position: absolute;
+    margin-top: 105px;
+    height: 605px;
+    width: 1526px;
+}
+
+
+#itemLeft {
+    position: absolute;
+    width: 26%;
+    height: 600px;
+}
+
+
+#itemMid {
+    position: absolute;
+    width: 48%;
+    height: 605px;
+    margin-left: 26.5%;
+}
+
+#min_mid_chart {
+    position: absolute;
+    width: 50%;
+    height: 45%;
+    margin-left: 5px;
+    margin-top: 325px;
+}
+
+#min_mid_chart_title {
+    position: absolute;
+    width: 100%;
+    height: 35px;
+    border-bottom: 1px rgba(165, 195, 255, 0.386) solid;
+
+}
+
+#min_mid_chart_title_point {
+    width: 7px;
+    height: 7px;
+    background-color: #81a7fff7;
+    margin-top: 3.5%;
+    margin-left: 4%;
+    border-radius: 50px;
+}
+
+#min_mid_chart_title_text {
+    color: white;
+    margin-top: 5px;
+    margin-left: 5px;
+}
+
+#mid_chart_map {
+    position: absolute;
+    margin-left: -220px;
+}
+
+#mid_chart_line {
+    position: absolute;
+    width: 100%;
+    height: 270px;
+    margin-top: 30px;
+}
+
+#mid_bg1 {
+    position: absolute;
+    width: 100%;
+    height: 605px;
+    background-image: url("../images/mid_bg1.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: auto 80%;
+    opacity: 50%;
+}
+
+#mid_bg2 {
+    position: absolute;
+    width: 100%;
+    height: 605px;
+    background-image: url("../images/mid_bg2.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: auto 100%;
+    opacity: 60%;
+}
+
+#mid_bg3 {
+    position: absolute;
+    width: 100%;
+    height: 605px;
+    background-image: url("../images/mid_bg3.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: auto 100%;
+    opacity: 60%;
+}
+
+#itemRight {
+    position: absolute;
+    margin-left: 75%;
+    width: 25%;
+    height: 600px;
+}
+
+#ltop {
+    position: absolute;
+    width: 97%;
+    height: 50%;
+    margin-right: 5px;
+    margin-left: 5px;
+}
+
+#ltop_chart_title {
+    position: absolute;
+    width: 100%;
+    height: 35px;
+    border-bottom: 1px rgba(165, 195, 255, 0.386) solid;
+}
+
+#ltop_chart_title_point {
+    width: 7px;
+    height: 7px;
+    background-color: #81a7fff7;
+    margin-top: 3.5%;
+    margin-left: 4%;
+    border-radius: 50px;
+}
+
+#ltop_chart_title_text {
+    color: white;
+    margin-top: 5px;
+    margin-left: 5px;
+}
+
+#ltop_chart {
+    position: absolute;
+    width: 100%;
+    height: 262px;
+    margin-top: 35px;
+    margin-left: -50px;
+}
+
+#lbottom {
+    position: absolute;
+    margin-top: 315px;
+    width: 97%;
+    height: 49%;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+#lbottom_chart_title {
+    position: absolute;
+    width: 100%;
+    height: 35px;
+    border-bottom: 1px rgba(165, 195, 255, 0.386) solid;
+}
+
+#lbottom_chart_title_point {
+    width: 7px;
+    height: 7px;
+    background-color: #81a7fff7;
+    margin-top: 3.5%;
+    margin-left: 4%;
+    border-radius: 50px;
+}
+
+#lbottom_chart_title_text {
+    color: white;
+    margin-top: 5px;
+    margin-left: 5px;
+}
+
+#lbottom_chart {
+    position: absolute;
+    width: 100%;
+    height: 262px;
+    margin-top: 50px;
+}
+
+#rtop {
+    position: absolute;
+    width: 97%;
+    height: 50%;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+#rtop_chart_title {
+    position: absolute;
+    width: 100%;
+    height: 35px;
+    border-bottom: 1px rgba(165, 195, 255, 0.386) solid;
+}
+
+#rtop_chart_title_point {
+    width: 7px;
+    height: 7px;
+    background-color: #81a7fff7;
+    margin-top: 3.5%;
+    margin-left: 4%;
+    border-radius: 50px;
+}
+
+#rtop_chart_title_text {
+    color: white;
+    margin-top: 5px;
+    margin-left: 5px;
+}
+
+#rtop_chart {
+    position: absolute;
+    width: 100%;
+    height: 262px;
+    margin-top: 40px;
+    margin-left: 8px;
+}
+
+#rbottom {
+    position: absolute;
+    margin-top: 315px;
+    width: 97%;
+    height: 49%;
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-inside: 5px;
+}
+
+#rbottom_chart_title {
+    position: absolute;
+    width: 100%;
+    height: 35px;
+    border-bottom: 1px rgba(165, 195, 255, 0.386) solid;
+}
+
+#rbottom_chart_title_point {
+    width: 7px;
+    height: 7px;
+    background-color: #81a7fff7;
+    margin-top: 3.5%;
+    margin-left: 4%;
+    border-radius: 50px;
+}
+
+#rbottom_chart_title_text {
+    color: white;
+    margin-top: 5px;
+    margin-left: 5px;
+}
+
+#rbottom_chart {
+    position: absolute;
+    width: 100%;
+    height: 262px;
+    margin-top: 30px;
+}
+
+/* 边框样式 */
+.item {
+    position: relative;
+    height: 5.135rem;
+    margin: .35rem;
+    border: 1px solid rgba(165, 195, 255, 0.386);
+}
+
+.item::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 10px;
+    height: 10px;
+    border-left: 2px solid #81a7fff7;
+    border-top: 2px solid #81a7fff7;
+    content: "";
+}
+
+.item::after {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 10px;
+    height: 10px;
+    border-right: 2px solid #81a7fff7;
+    border-top: 2px solid #81a7fff7;
+    content: "";
+}
+
+.item-foot {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+.item-foot::before {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 10px;
+    height: 10px;
+    border-left: 2px solid #81a7fff7;
+    border-bottom: 2px solid #81a7fff7;
+    content: "";
+}
+
+.item-foot::after {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 10px;
+    height: 10px;
+    border-right: 2px solid #81a7fff7;
+    border-bottom: 2px solid #81a7fff7;
+    content: "";
+}
+
+.inline-block-div {
+    display: inline-block;
+    width: 50%; /* 或你想要的任何宽度 */
+    box-sizing: border-box; /* 包括padding和border在内计算宽度 */
+    vertical-align: top; /* 确保顶部对齐 */
+}
+
+#forecast {
+    position: absolute;
+    width: 110px;
+    height: 50px;
+    background-color: #091540;
+    opacity: 0.5;
+    margin-left: 1380px;
+    margin-top: 10px;
+    border-radius: 50px
+}
+
+#forecast span {
+    color: white;
+}
+
+
+

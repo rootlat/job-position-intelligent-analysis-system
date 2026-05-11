@@ -1,0 +1,89 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>岗位求职智能分析系统</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+    <script type="text/javascript" src="../static/js/index.js"></script>
+</head>
+
+<body>
+    <!-- 头部主题 -->
+    <div id="itemTop">
+        <div id="title_">
+            <h1>岗位求职智能分析系统</h1>
+        </div>
+        <button id="forecast" type="button" onclick="window.open('http://127.0.0.1:8000/skl')"><span>岗位推荐</span></button>
+    </div>
+
+    <!-- 底部主题 -->
+    <div id="itemBottom">
+
+        <!-- 左边区域 -->
+        <div id="itemLeft">
+            <!-- 上图 -->
+            <div class="item" id="ltop">
+                <div id="ltop_chart_title">
+                    <div class="inline-block-div" id="ltop_chart_title_point"></div>
+                    <div class="inline-block-div" id="ltop_chart_title_text">岗位各学历招聘人数占比</div>
+                </div>
+                <div id="ltop_chart">{{ ltop_chart | safe }}</div>
+                <div class="item-foot"></div>
+            </div>
+            <!-- 下图 -->
+            <div class="item" id="lbottom">
+                <div id="lbottom_chart_title">
+                    <div class="inline-block-div" id="lbottom_chart_title_point"></div>
+                    <div class="inline-block-div" id="lbottom_chart_title_text">岗位各工作经验招聘人数</div>
+                </div>
+                <div id="lbottom_chart">{{ lbottom_chart | safe }}</div>
+                <div class="item-foot"></div>
+            </div>
+        </div>
+
+        <!-- 中部区域 -->
+        <div class="item" id="itemMid">
+            <div id="mid_bg1"></div>
+            <div id="mid_bg2"></div>
+            <div id="mid_bg3"></div>
+            <div id="mid_chart_map">{{ mid_chart_map | safe }}</div>
+            <div class="item" id="min_mid_chart">
+                <div id="min_mid_chart_title">
+                    <div class="inline-block-div" id="min_mid_chart_title_point"></div>
+                    <div class="inline-block-div" id="min_mid_chart_title_text">岗位最多的城市TOP7</div>
+                </div>
+                <div id="mid_chart_line">{{ mid_chart_line | safe }}</div>
+                <div class="item-foot"></div>
+            </div>
+            <div class="item-foot"></div>
+        </div>
+
+        <!-- 右部区域 -->
+        <div id="itemRight">
+            <!-- 上图 -->
+            <div class="item" id="rtop">
+                <div id="rtop_chart_title">
+                    <div class="inline-block-div" id="rtop_chart_title_point"></div>
+                    <div class="inline-block-div" id="rtop_chart_title_text">岗位各区间薪资人数</div>
+                </div>
+                <div id="rtop_chart">{{ rtop_chart | safe }}</div>
+                <div class="item-foot"></div>
+            </div>
+            <!-- 下图 -->
+            <div class="item" id="rbottom">
+                <div id="lbottom_chart_title">
+                    <div class="inline-block-div" id="rbottom_chart_title_point"></div>
+                    <div class="inline-block-div" id="rbottom_chart_title_text">岗位技能需求TOP30</div>
+                </div>
+                <div id="rbottom_chart">{{ rbottom_chart | safe }}</div>
+                <div class="item-foot"></div>
+            </div>
+        </div>
+
+    </div>
+
+
+</body>
+</html>
